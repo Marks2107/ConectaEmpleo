@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conecta Empleo · Orientación profesional</title>
+<link rel="stylesheet" href="./estilos.css">
+<header><strong>Conecta<span>Empleo</span></strong><nav aria-label="Secciones"><a href="#inicio">Primer empleo</a><a href="#comparar">Comparar ofertas</a><a href="#sector">Cambiar de sector</a></nav></header>
+<main>
+<section id="inicio"><h1 tabindex="-1">Mi primer empleo</h1><p class="intro">Encuentra una vacante de nivel inicial y revisa sus requisitos antes de postular.</p>
+<div class="filters"><label>Modalidad <select id="mode"><option>Todas</option><option>Remota</option><option>Híbrida</option></select></label><label><input id="rank" type="checkbox" checked> Sugerencias de IA simulada</label></div>
+<div class="grid"><div id="jobs"></div><aside><h2>Mis postulaciones</h2><div id="receipts" aria-live="polite"></div></aside></div></section>
+<section id="comparar" hidden><h1 tabindex="-1">Comparar ofertas</h1><p class="intro">Elige dos vacantes para revisar sus condiciones y decidir cuál guardar.</p><div class="grid"><article><fieldset id="choices"><legend>Ofertas para comparar</legend></fieldset><div id="comparison" aria-live="polite"></div></article><aside><h2>Ofertas guardadas</h2><div id="saved"></div><h2>Seguimiento</h2><p>Coordinación de proyectos<br><strong>Entrevista realizada</strong><br>Última actualización · 5 de diciembre</p></aside></div></section>
+<section id="sector" hidden><h1 tabindex="-1">Cambiar de sector</h1><p class="intro">Explora cómo aplicar tus habilidades en otro sector y arma una ruta de aprendizaje.</p><div class="grid"><article><label>Sector de interés <select id="industry"><option>Tecnología</option><option>Operaciones</option></select></label><fieldset id="skills"><legend>Habilidades que ya tienes</legend></fieldset><label><input type="checkbox" id="assist" checked> Usar sugerencias de IA simulada</label><div id="roles"></div></article><aside><h2>Mi ruta de formación</h2><div id="plan" aria-live="polite">Elige un rol para ver los pasos de aprendizaje.</div></aside></div></section>
+<footer>Prototipo de práctica · Vacantes y postulaciones simuladas. Los cambios duran mientras esta página permanezca abierta.</footer></main>
+<script src="./app.js"></script></html>
+
